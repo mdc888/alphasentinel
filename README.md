@@ -1,38 +1,18 @@
-# 🛡️ AlphaSentinel — Multi-Agent AI Trade Risk Filter
+# 🛡️ AlphaSentinel — Multi-Agent AI Suite for Trading & Financial Research
 
-**AlphaSentinel** is a real-time financial risk-management system that bridges **Algorithmic Trading** and **Large Language Models (LLMs)**.
+**AlphaSentinel** is a comprehensive FinTech AI platform combining **Algorithmic Trading Risk Management** and **Document Intelligence (RAG)**.
 
-Before entering a trade on Crypto or Equities, AlphaSentinel deploys a **3-Agent Pipeline** to evaluate market conditions:
-1. **Technical Analyst Agent:** Evaluates live price action, `RSI(14)`, `SMA-20`, and `SMA-50`.
-2. **News & Sentiment Agent:** Uses live **Web Search** to scan breaking news and regulatory risks.
-3. **Chief Risk Manager Agent:** Weighs both reports and outputs a structured trade decision (`True/False`), risk score (`1-10`), and concise reasoning.
+## 🚀 Key Modules
+1. **Multi-Agent Trade Filter:** Evaluates Crypto (`ccxt`) and Stocks (`yfinance`) in real-time using a 3-agent pipeline (Technical Analyst, Live News Researcher, Chief Risk Officer) to output deterministic `Pydantic` trade decisions.
+2. **Financial Document RAG:** Allows users to upload financial reports, whitepapers, or contracts (PDF), chunks the text, computes vector embeddings (`text-embedding-3-small`), and answers questions strictly grounded in the source text.
 
 ## 🛠️ Tech Stack
-- **Language:** Python
-- **AI & Agents:** OpenAI Responses API, Structured Outputs (`Pydantic`), Live Web Search Tool
-- **Market Data & Quant:** `ccxt` (Crypto), `yfinance` (Stocks), `pandas` (Technical Indicators)
-- **Frontend UI:** `Gradio`
+- **Backend & AI:** Python, OpenAI API, Pydantic, NumPy (Vector Search), `pypdf`
+- **Market Data:** `ccxt`, `yfinance`, `pandas`
+- **UI & Deployment:** `Gradio`, hosted 24/7 on Render Cloud
 
-## 🚀 How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd alphasentinel
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Set up your API key:**
-   Create a `.env` file in the root directory and add:
-   ```text
-   OPENAI_API_KEY=your-openai-api-key
-   ```
-
-4. **Launch the app:**
-   ```bash
-   python app.py
-   ```
+## 💻 Local Setup
+1. `git clone https://github.com`
+2. `pip install -r requirements.txt`
+3. Add `OPENAI_API_KEY=your_key` to a `.env` file.
+4. Run `python app.py`
