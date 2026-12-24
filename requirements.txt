@@ -5,3 +5,6 @@ pandas
 gradio
 pydantic
 python-dotenv
+pypdf
+numpy
+chromadb
